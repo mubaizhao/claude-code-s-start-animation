@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+painting/.counter
+CLAUDE.md
+screen_translator/
+launch.vbs
+run.bat
+requirements.txt
+.env.example
+test_git.m
